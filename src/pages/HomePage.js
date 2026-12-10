@@ -13,7 +13,7 @@ const FEATURED_ROOMS = [
   {
     tag: 'Standard',
     title: ROOMS_DATA[0].title,
-    price: '$65 USD',
+    price: '$60 USD',
     desc: 'Max 2 guests · Single Bed',
     img: ROOMS_DATA[0].img,
     id: ROOMS_DATA[0].id,
@@ -21,7 +21,7 @@ const FEATURED_ROOMS = [
   {
     tag: 'Signature',
     title: ROOMS_DATA[1].title,
-    price: '$70 USD',
+    price: '$65 USD',
     desc: 'Max 2 guests · Single Bed',
     img: ROOMS_DATA[1].img,
     id: ROOMS_DATA[1].id,
@@ -29,7 +29,7 @@ const FEATURED_ROOMS = [
   {
     tag: 'Premium',
     title: ROOMS_DATA[2].title,
-    price: '$75 USD',
+    price: '$70 USD',
     desc: 'Base 2 guests · Double Bed',
     img: ROOMS_DATA[2].img,
     id: ROOMS_DATA[2].id,
